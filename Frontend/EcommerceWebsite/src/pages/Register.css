@@ -1,0 +1,106 @@
+/* General Page Layout */
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f2f4f7;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Card Style */
+.register-card {
+  background: white;
+  padding: 2rem 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+  width: 400px;
+  max-width: 90%;
+}
+
+/* Title */
+.register-title {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Form Fields */
+.register-form label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #555;
+}
+
+.register-form input,
+.register-form select {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.register-form input:focus,
+.register-form select:focus {
+  border-color: #007bff;
+}
+
+/* Button */
+.register-form button {
+  width: 100%;
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.register-form button:hover {
+  background: #0056b3;
+}
+
+/* Message Styles */
+.register-message {
+  text-align: center;
+  margin-bottom: 15px;
+  font-weight: 500;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+.register-message.success {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+.register-message.error {
+  background-color: #ffebee;
+  color: #c62828;
+}
+
+/* Login Redirect */
+.register-login-link {
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+}
+
+.register-login-link span {
+  color: #007bff;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.register-login-link span:hover {
+  text-decoration: underline;
+}
